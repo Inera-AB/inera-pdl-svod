@@ -1,0 +1,47 @@
+id: inera.fhir.inera-pdl-svod
+canonical: https://fhir.inera.se/ig/inera-pdl-svod
+name: IneraPdlSvod
+title: "Inera PDL och SVOD"
+description: "Gemensamt regelverksskikt i FHIR R5 för Ineras tjänster: ägarskap (Provenance), visning för invånaren (meta) och logg (AuditEvent) enligt patientdatalagen (PDL) och lagen om sammanhållen vård- och omsorgsdokumentation (SVOD)."
+status: draft
+version: 0.1.0
+fhirVersion: 5.0.0
+copyrightYear: 2026+
+releaseLabel: ci-build
+license: CC0-1.0
+
+publisher:
+  name: Inera AB
+  url: https://www.inera.se
+
+jurisdiction: urn:iso:std:iso:3166#SE "Sweden"
+
+dependencies:
+  inera.fhir.inera-core: 0.1.0
+
+parameters:
+  show-inherited-invariants: false
+  usage-stats-opt-out: true
+  i18n-default-lang: sv
+
+pages:
+  index.md:
+    title: Hem
+  introduction.md:
+    title: Inledning
+  provenance.md:
+    title: Ägarskap (Provenance)
+  meta.md:
+    title: Visning för invånaren (meta)
+  logg.md:
+    title: Logg (AuditEvent)
+  tillampning.md:
+    title: Tillämpning i en tjänste-IG
+  rivta-mappning.md:
+    title: Motsvarighet i RIV-TA
+  about.md:
+    title: Om
+  downloads.md:
+    title: Nedladdningar
+  version-history.md:
+    title: Versionshistorik

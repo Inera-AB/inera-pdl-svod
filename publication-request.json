@@ -1,0 +1,14 @@
+{
+  "mode" : "milestone",
+  "status" : "trial-use",
+  "sequence" : "STU 1",
+  "desc" : "Första version av det gemensamma regelverksskiktet för PDL och SVOD.",
+  "first" : true,
+  "title" : "Inera PDL och SVOD",
+  "category" : "National Base",
+  "introduction" : "Gemensamt regelverksskikt i FHIR R5: Provenance, meta och logg.",
+  "ci-build" : "https://inera-ab.github.io/inera-pdl-svod",
+  "registry-description" : "Gemensamt regelverksskikt i FHIR R5 för Ineras tjänster: Provenance, meta och logg enligt PDL och SVOD.",
+  "registry-country" : "se",
+  "registry-authority" : "Inera"
+}

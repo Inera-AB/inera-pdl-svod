@@ -1,0 +1,24 @@
+<ul class="nav navbar-nav">
+  <li><a href="index.html">Hem</a></li>
+  <li><a href="introduction.html">Inledning</a></li>
+  <li class="dropdown">
+    <a data-toggle="dropdown" href="#" class="dropdown-toggle">Regelverksskiktet<b class="caret"> </b></a>
+    <ul class="dropdown-menu">
+      <li><a href="provenance.html">Ägarskap (Provenance)</a></li>
+      <li><a href="meta.html">Visning för invånaren (meta)</a></li>
+      <li><a href="logg.html">Logg (AuditEvent)</a></li>
+      <li><a href="tillampning.html">Tillämpning i en tjänste-IG</a></li>
+      <li><a href="rivta-mappning.html">Motsvarighet i RIV-TA</a></li>
+    </ul>
+  </li>
+  <li class="dropdown">
+    <a data-toggle="dropdown" href="#" class="dropdown-toggle">Om<b class="caret"> </b></a>
+    <ul class="dropdown-menu">
+      <li><a href="about.html">Styrning och förvaltning</a></li>
+      <li><a href="downloads.html">Nedladdningar</a></li>
+      <li><a href="version-history.html">Versionshistorik</a></li>
+    </ul>
+  </li>
+  <li><a href="artifacts.html">Artefakter</a></li>
+  <li><a href="https://fhir.inera.se/" target="_blank" rel="noopener">FHIR på Inera <span aria-hidden="true">&#8599;</span></a></li>
+</ul>

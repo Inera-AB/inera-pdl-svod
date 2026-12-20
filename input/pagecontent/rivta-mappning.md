@@ -1,0 +1,13 @@
+Tjänstekontrakt enligt RIV-TA förmedlar PDL-information i en `accessControlHeader`. Så här motsvaras den i FHIR:
+
+| RIV-TA | FHIR | Kommentar |
+|---|---|---|
+| `accessControlHeader.accountableHealthcareProviderId` | `Provenance.agent[personuppgiftsansvarig].who` | |
+| `accessControlHeader.accountableCareUnitId` | `Provenance.agent[ansvarigEnhet].who` | |
+| `accessControlHeader.blockComparisonTime` | `Provenance.recorded` | |
+| `accessControlHeader.patientId` | `Provenance.target` → resursens patient | Behöver inte förmedlas separat |
+| `accessControlHeader.approvedForPatient` | `meta.security` = `ej-for-invanare` när värdet är false | |
+| `accessControlHeader.careProcessId` | – | Hälsoärende ingår inte i denna version |
+| `*Header.sourceSystemId` | `meta.source` (förslag) | Inte fastställt |
+
+HSA-id uttrycks i FHIR med `system` = `urn:oid:1.2.752.29.4.19` enligt Inera Core.
