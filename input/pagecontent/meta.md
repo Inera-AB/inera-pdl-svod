@@ -1,18 +1,32 @@
-Om en uppgift inte får visas för invånaren märks den i `meta.security` med koden `ej-for-invanare` från kodsystemet [Visning för invånaren](CodeSystem-invanarvisning.html):
+Två uppgifter som hör till regelverket följer med i resursens egen `meta`:
+
+| Element | Innehåll | RIV-TA |
+|---|---|---|
+| `meta.source` | Källsystemets `Endpoint` i tjänstekatalogen | `sourceSystemId` |
+| `meta.security` | `NOPAT` om uppgiften inte får visas för invånaren | `approvedForPatient` = false |
+
+### Källsystem
+
+`meta.source` SKA anges med en URI som identifierar källsystemets `Endpoint` i tjänstekatalogen. Den används för att veta varifrån uppgiften kommer när svar från flera källsystem sammanställs.
+
+### Visning för invånaren
+
+Om en uppgift inte får visas för invånaren märks den med koden `NOPAT` från HL7:s kodsystem [v3-ActCode](http://terminology.hl7.org/CodeSystem/v3-ActCode):
 
 ```json
 "meta": {
+  "source": "[tjänstekatalogens bas-URL]/Endpoint/[id]",
   "security": [
     {
-      "system": "https://fhir.inera.se/ig/inera-pdl-svod/CodeSystem/invanarvisning",
-      "code": "ej-for-invanare"
+      "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+      "code": "NOPAT"
     }
   ]
 }
 ```
 
 - Saknas märkningen får uppgiften visas för invånaren, om inte annat följer av tjänstens regler.
-- En konsument som visar information för invånaren SKA inte visa uppgifter med märkningen.
+- En konsument som visar information för invånaren SKA inte visa uppgifter märkta `NOPAT`.
 - En tjänste-IG anger om märkningen gäller i tjänsten, och binder `meta.security` till [Visning för invånaren](ValueSet-invanarvisning-vs.html) i sina profiler.
 
 Märkningar för invånarens egna skyddade personuppgifter (sekretessmarkering, skyddad folkbokföring) hör till Patient och beskrivs i Inera Core.

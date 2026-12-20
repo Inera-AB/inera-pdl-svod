@@ -17,5 +17,4 @@ Den här IG:n är till för den som skriver en tjänste-IG, och för producenter
 ### Avgränsningar i denna version
 
 - **Hälsoärende** (`careProcessId`) ingår inte.
-- **Källsystem** (`sourceSystemId`) är inte fastställt. En möjlighet är `meta.source`.
 - **Spärrkontrollen** själv beskrivs inte här, bara den information som behövs för den.

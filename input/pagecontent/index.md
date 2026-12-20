@@ -5,7 +5,7 @@ Inera PDL och SVOD är det gemensamma regelverksskiktet för Ineras FHIR-tjänst
 | Del | Uttrycks med | Används till |
 |---|---|---|
 | [Ägarskap](provenance.html) | [Inera PDL Provenance](StructureDefinition-inera-pdl-provenance.html) | Följesedel med informationsägare (vårdenhet och vårdgivare) och dokumentationstidpunkt, som underlag för spärrkontroll och åtkomst |
-| [Visning för invånaren](meta.html) | `meta.security` med [Visning för invånaren](ValueSet-invanarvisning-vs.html) | Om en uppgift får visas för invånaren |
+| [Källsystem och visning för invånaren](meta.html) | `meta.source` och `meta.security` (`NOPAT`) | Varifrån uppgiften kommer, och om den får visas för invånaren |
 | [Logg](logg.html) | [Inera PDL AuditEvent](StructureDefinition-inera-pdl-auditevent.html) | Loggning av åtkomst, och invånarens insyn i loggen |
 
 ---
@@ -14,7 +14,7 @@ Inera PDL och SVOD är det gemensamma regelverksskiktet för Ineras FHIR-tjänst
 
 Regelverksskiktet är gemensamt, precis som grunddata i [Inera Core](https://fhir.inera.se/ig/inera-core). En tjänste-IG, till exempel [1177-on-FHIR](https://fhir.inera.se/ig/1177-on-fhir), påför hela eller delar av regelverksskiktet och anger hur. Se [Tillämpning i en tjänste-IG](tillampning.html).
 
-Själva spärr- och samtyckeskontrollen och federationen ligger utanför FHIR-IG:erna. De beskrivs på [FHIR på Inera](https://fhir.inera.se/).
+Spärrkontroll, syfte från åtkomsttoken och loggning görs av den som lämnar ut uppgifterna. Aggregering baserat på ett index görs i infrastrukturen. Spärr- och samtyckeskontrollen och federationen ligger utanför FHIR-IG:erna. De beskrivs på [FHIR på Inera](https://fhir.inera.se/).
 
 ---
 

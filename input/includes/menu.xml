@@ -5,7 +5,7 @@
     <a data-toggle="dropdown" href="#" class="dropdown-toggle">Regelverksskiktet<b class="caret"> </b></a>
     <ul class="dropdown-menu">
       <li><a href="provenance.html">Ägarskap (Provenance)</a></li>
-      <li><a href="meta.html">Visning för invånaren (meta)</a></li>
+      <li><a href="meta.html">Källsystem och visning (meta)</a></li>
       <li><a href="logg.html">Logg (AuditEvent)</a></li>
       <li><a href="tillampning.html">Tillämpning i en tjänste-IG</a></li>
       <li><a href="rivta-mappning.html">Motsvarighet i RIV-TA</a></li>

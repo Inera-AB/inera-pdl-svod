@@ -32,7 +32,7 @@ pages:
   provenance.md:
     title: Ägarskap (Provenance)
   meta.md:
-    title: Visning för invånaren (meta)
+    title: Källsystem och visning för invånaren (meta)
   logg.md:
     title: Logg (AuditEvent)
   tillampning.md:
