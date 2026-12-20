@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Provenance xmlns="http://hl7.org/fhir">
+  <id value="ExampleProvenanceFastKontakt"/>
+  <meta>
+    <profile value="https://fhir.inera.se/ig/inera-pdl-svod/StructureDefinition/inera-pdl-provenance"/>
+  </meta>
+  <language value="sv"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Genererad berättande text: Provenance ExampleProvenanceFastKontakt</b></p><a name="ExampleProvenanceFastKontakt"> </a><a name="hcExampleProvenanceFastKontakt"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profil: <a href="StructureDefinition-inera-pdl-provenance.html">Inera PDL Provenance</a></p></div><p>Härkomst för <a href="CareTeam/ExampleCareManager">CareTeam/ExampleCareManager</a></p><p>Sammanfattning</p><table class="grid"><tr><td>Registrerad</td><td>2026-01-15 10:00:00+0100</td></tr></table><p><b>Agenter</b></p><table class="grid"><tr><td><b>Typ</b></td><td><b>vem</b></td><td><b>På uppdrag av</b></td></tr><tr><td><span title="Koder:{http://terminology.hl7.org/CodeSystem/provenance-participant-type custodian}">Custodian</span></td><td><a href="file:///home/runner/work/inera-core/inera-core/output/Organization-ExampleOrganization.html">Vårdcentralen Solrosen</a></td><td>Region Exempel (Identifier: <code>urn:oid:1.2.752.29.4.19</code>/SE2321000016-0001)</td></tr><tr><td><span title="Koder:{http://terminology.hl7.org/CodeSystem/provenance-participant-type author}">Author</span></td><td><a href="file:///home/runner/work/inera-core/inera-core/output/PractitionerRole-ExamplePractitionerRole.html">Eva Svensson (urn:oid:1.2.752.29.4.19#SE2321000016-ABC123): Sjuksköterska at Vårdcentralen Solrosen (urn:oid:1.2.752.29.4.19#SE2321000016-VC123)</a></td><td/></tr></table></div>
+  </text>
+  <target>
+    <reference value="CareTeam/ExampleCareManager"/>
+  </target>
+  <recorded value="2026-01-15T10:00:00+01:00"/>
+  <agent>
+    <type>
+      <coding>
+        <system value="http://terminology.hl7.org/CodeSystem/provenance-participant-type"/>
+        <code value="custodian"/>
+      </coding>
+    </type>
+    <who>
+      <reference value="Organization/ExampleOrganization"/>
+      <display value="Vårdcentralen Solrosen"/>
+    </who>
+    <onBehalfOf>
+      <identifier>
+        <system value="urn:oid:1.2.752.29.4.19"/>
+        <value value="SE2321000016-0001"/>
+      </identifier>
+      <display value="Region Exempel"/>
+    </onBehalfOf>
+  </agent>
+  <agent>
+    <type>
+      <coding>
+        <system value="http://terminology.hl7.org/CodeSystem/provenance-participant-type"/>
+        <code value="author"/>
+      </coding>
+    </type>
+    <who>
+      <reference value="PractitionerRole/ExamplePractitionerRole"/>
+    </who>
+  </agent>
+</Provenance>

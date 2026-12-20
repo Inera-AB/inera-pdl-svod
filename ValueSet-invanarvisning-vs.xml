@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<ValueSet xmlns="http://hl7.org/fhir">
+  <id value="invanarvisning-vs"/>
+  <text>
+    <status value="extensions"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Genererad berättande text: ValueSet invanarvisning-vs</b></p><a name="invanarvisning-vs"> </a><a name="hcinvanarvisning-vs"> </a><ul><li>Include dessa koder enligt definitionen i <a href="http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActCode.html"><code>http://terminology.hl7.org/CodeSystem/v3-ActCode</code></a><span title="Versionen är inte uttryckligen angiven, vilket innebär att den är fast till 11.0.0, versionen som hittas via paketreferenserna"> version &#x1F4E6;11.0.0</span><table class="none"><tr><td style="white-space:nowrap"><b>Kod</b></td><td><b>Visning</b></td><td><b>Definition</b></td></tr><tr><td><a href="http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActCode.html#v3-ActCode-NOPAT">NOPAT</a></td><td>no disclosure to patient, family or caregivers without attending provider's authorization</td><td>Prohibition on disclosing information to patient, family or caregivers without attending provider's authorization.<br/><br/>*Usage Note:* The information may be labeled with the ActInformationSensitivity TBOO code, triggering application of this RefrainPolicy code as a handling caveat controlling access.<br/><br/>Maps to FHIR NOPAT: Typically, this is used on an Alert resource, when the alert records information on patient abuse or non-compliance.<br/><br/>FHIR print name is &quot;keep information from patient&quot;. Maps to the French realm - code: INVISIBLE\_PATIENT.<br/><br/> *  displayName: Document non visible par le patient<br/> *  codingScheme: 1.2.250.1.213.1.1.4.13<br/><br/>French use case: A label for documents that the author chose to hide from the patient until the content can be disclose to the patient in a face to face meeting between a healthcare professional and the patient (in French law some results like cancer diagnosis or AIDS diagnosis must be announced to the patient by a healthcare professional and should not be find out by the patient alone).</td></tr></table></li></ul></div>
+  </text>
+  <url value="https://fhir.inera.se/ig/inera-pdl-svod/ValueSet/invanarvisning-vs"/>
+  <version value="0.1.0"/>
+  <name value="InvanarvisningVS"/>
+  <title value="Visning för invånaren"/>
+  <status value="draft"/>
+  <experimental value="true"/>
+  <date value="2026-12-20T09:59:49+00:00"/>
+  <publisher value="Inera AB"/>
+  <contact>
+    <name value="Inera AB"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://www.inera.se"/>
+    </telecom>
+  </contact>
+  <description value="Säkerhetsmärkningar i meta.security som styr om en uppgift får visas för invånaren. NOPAT anger att uppgiften inte får visas för invånaren."/>
+  <jurisdiction>
+    <coding>
+      <system value="urn:iso:std:iso:3166"/>
+      <code value="SE"/>
+      <display value="Sweden"/>
+    </coding>
+  </jurisdiction>
+  <compose>
+    <include>
+      <system value="http://terminology.hl7.org/CodeSystem/v3-ActCode"/>
+      <concept>
+        <code value="NOPAT"/>
+        <display value="no disclosure to patient, family or caregivers without attending provider's authorization"/>
+      </concept>
+    </include>
+  </compose>
+</ValueSet>

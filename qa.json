@@ -1,0 +1,20 @@
+{
+  "url" : "https://fhir.inera.se/ig/inera-pdl-svod/ImplementationGuide/inera.fhir.inera-pdl-svod",
+  "name" : "IneraPdlSvod",
+  "title" : "Inera PDL och SVOD",
+  "description" : "Gemensamt regelverksskikt i FHIR R5 för Ineras tjänster: ägarskap (Provenance), visning för invånaren (meta) och logg (AuditEvent) enligt patientdatalagen (PDL) och lagen om sammanhållen vård- och omsorgsdokumentation (SVOD).",
+  "status" : "draft",
+  "package-id" : "inera.fhir.inera-pdl-svod",
+  "ig-ver" : "0.1.0",
+  "date" : "Sun, 20 Dec, 2026 09:59:49 +0000",
+  "dateISO8601" : "2026-12-20T09:59:49+00:00",
+  "errs" : 4,
+  "warnings" : 3,
+  "hints" : 39,
+  "broken-links" : 2,
+  "suppressed-hints" : 1,
+  "suppressed-warnings" : 2,
+  "version" : "5.0.0",
+  "tool" : "6.0.0-snapshot1 (3)",
+  "maxMemory" : 622776320
+}

@@ -1,0 +1,71 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://fhir.inera.se/ig/inera-pdl-svod/AuditEvent/ExampleAuditEventLasning> a fhir:AuditEvent ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:id [ fhir:v "ExampleAuditEventLasning"] ; # 
+  fhir:meta [
+     fhir:profile ( [
+       fhir:v "https://fhir.inera.se/ig/inera-pdl-svod/StructureDefinition/inera-pdl-auditevent"^^xsd:anyURI ;
+       fhir:link <https://fhir.inera.se/ig/inera-pdl-svod/StructureDefinition/inera-pdl-auditevent>
+     ] )
+  ] ; # 
+  fhir:language [ fhir:v "sv"] ; # 
+  fhir:text [
+     fhir:status [ fhir:v "generated" ] ;
+     fhir:div [ fhir:v "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Genererad berättande text: AuditEvent ExampleAuditEventLasning</b></p><a name=\"ExampleAuditEventLasning\"> </a><a name=\"hcExampleAuditEventLasning\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profil: <a href=\"StructureDefinition-inera-pdl-auditevent.html\">Inera PDL AuditEvent</a></p></div><p><b>category</b>: <span title=\"Koder:{http://terminology.hl7.org/CodeSystem/audit-event-type rest}\">Restful Operation</span></p><p><b>code</b>: <span title=\"Koder:{http://hl7.org/fhir/restful-interaction search-type}\">search-type</span></p><p><b>action</b>: Read</p><p><b>recorded</b>: 2026-03-02 09:15:00+0100</p><p><b>authorization</b>: <span title=\"Koder:{http://terminology.hl7.org/CodeSystem/v3-ActReason TREAT}\">treatment</span></p><p><b>patient</b>: <a href=\"file:///home/runner/work/inera-core/inera-core/output/Patient-ExamplePatient.html\">Anna Andersson  Female, Födelsedatum: 1978-05-23 ( http://electronichealth.se/identifier/personnummer#197805232382)</a></p><h3>Agents</h3><table class=\"grid\"><tr><td style=\"display: none\">-</td><td><b>Who</b></td><td><b>Requestor</b></td></tr><tr><td style=\"display: none\">*</td><td><a href=\"file:///home/runner/work/inera-core/inera-core/output/PractitionerRole-ExamplePractitionerRole.html\">Eva Svensson (urn:oid:1.2.752.29.4.19#SE2321000016-ABC123): Sjuksköterska at Vårdcentralen Solrosen (urn:oid:1.2.752.29.4.19#SE2321000016-VC123)</a></td><td>true</td></tr></table><h3>Sources</h3><table class=\"grid\"><tr><td style=\"display: none\">-</td><td><b>Observer</b></td></tr><tr><td style=\"display: none\">*</td><td><a href=\"file:///home/runner/work/inera-core/inera-core/output/Organization-ExampleOrganization.html\">Vårdcentralen Solrosen (urn:oid:1.2.752.29.4.19#SE2321000016-VC123)</a></td></tr></table><h3>Entities</h3><table class=\"grid\"><tr><td style=\"display: none\">-</td><td><b>What</b></td></tr><tr><td style=\"display: none\">*</td><td><a href=\"CareTeam/ExampleCareManager\">CareTeam/ExampleCareManager</a></td></tr></table></div>"^^rdf:XMLLiteral ]
+  ] ; # 
+  fhir:category ( [
+     fhir:coding ( [
+       fhir:system [ fhir:v "http://terminology.hl7.org/CodeSystem/audit-event-type"^^xsd:anyURI ] ;
+       fhir:code [ fhir:v "rest" ] ;
+       fhir:display [ fhir:v "Restful Operation" ]
+     ] )
+  ] ) ; # 
+  fhir:code [
+     fhir:coding ( [
+       fhir:system [ fhir:v "http://hl7.org/fhir/restful-interaction"^^xsd:anyURI ] ;
+       fhir:code [ fhir:v "search-type" ] ;
+       fhir:display [ fhir:v "search-type" ]
+     ] )
+  ] ; # 
+  fhir:action [ fhir:v "R"] ; # 
+  fhir:recorded [ fhir:v "2026-03-02T09:15:00+01:00"^^xsd:dateTime] ; # 
+  fhir:authorization ( [
+     fhir:coding ( [
+       fhir:system [ fhir:v "http://terminology.hl7.org/CodeSystem/v3-ActReason"^^xsd:anyURI ] ;
+       fhir:code [ fhir:v "TREAT" ] ;
+       fhir:display [ fhir:v "treatment" ]
+     ] )
+  ] ) ; # 
+  fhir:patient [
+     fhir:link <https://fhir.inera.se/ig/inera-pdl-svod/Patient/ExamplePatient> ;
+     fhir:reference [ fhir:v "Patient/ExamplePatient" ]
+  ] ; # 
+  fhir:agent ( [
+     fhir:who [
+       fhir:link <https://fhir.inera.se/ig/inera-pdl-svod/PractitionerRole/ExamplePractitionerRole> ;
+       fhir:reference [ fhir:v "PractitionerRole/ExamplePractitionerRole" ]
+     ] ;
+     fhir:requestor [ fhir:v true ]
+  ] ) ; # 
+  fhir:source [
+     fhir:observer [
+       fhir:link <https://fhir.inera.se/ig/inera-pdl-svod/Organization/ExampleOrganization> ;
+       fhir:reference [ fhir:v "Organization/ExampleOrganization" ]
+     ]
+  ] ; # 
+  fhir:entity ( [
+     fhir:what [
+       fhir:link <https://fhir.inera.se/ig/inera-pdl-svod/CareTeam/ExampleCareManager> ;
+       fhir:reference [ fhir:v "CareTeam/ExampleCareManager" ]
+     ]
+  ] ) . # 
+
+# -------------------------------------------------------------------------------------
+

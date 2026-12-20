@@ -1,0 +1,35 @@
+# inera.fhir.inera-pdl-svod#0.1.0: Inera PDL och SVOD(sv)
+
+## Pages
+
+* [Hem](sv/index.md)
+* [Nedladdningar](sv/downloads.md)
+* [Motsvarighet i RIV-TA](sv/rivta-mappning.md)
+* [Om](sv/about.md)
+* [Versionshistorik](sv/version-history.md)
+* [Logg (AuditEvent)](sv/logg.md)
+* [Källsystem och visning för invånaren (meta)](sv/meta.md)
+* [Inledning](sv/introduction.md)
+* [Tillämpning i en tjänste-IG](sv/tillampning.md)
+* [Ägarskap (Provenance)](sv/provenance.md)
+* [Sammanfattning av artefakter](sv/artifacts.md)
+
+## Resources
+
+### ValueSets
+
+* [Visning för invånaren](sv/ValueSet-invanarvisning-vs.md)
+
+### Resource Profiles
+
+* [Inera PDL AuditEvent](sv/StructureDefinition-inera-pdl-auditevent.md)
+* [Inera PDL Provenance](sv/StructureDefinition-inera-pdl-provenance.md)
+
+### ImplementationGuides
+
+* [Inera PDL och SVOD](sv/ImplementationGuide-inera.fhir.inera-pdl-svod.md)
+
+### Examples
+
+* [ExampleAuditEventLasning (AuditEvent)](sv/AuditEvent-ExampleAuditEventLasning.md)
+* [ExampleProvenanceFastKontakt (Provenance)](sv/Provenance-ExampleProvenanceFastKontakt.md)

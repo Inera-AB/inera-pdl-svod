@@ -1,0 +1,11 @@
+{
+  "codeSystems" : [{
+    "url" : "https://fhir.inera.se/ig/inera-pdl-svod/ValueSet/invanarvisning-vs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "InvanarvisningVS",
+    "title" : "Visning för invånaren",
+    "description" : "Säkerhetsmärkningar i meta.security som styr om en uppgift får visas för invånaren. NOPAT anger att uppgiften inte får visas för invånaren.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/v3-ActCode"]
+  }]
+}

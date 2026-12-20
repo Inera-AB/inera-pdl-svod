@@ -1,0 +1,53 @@
+{
+  "resourceType" : "AuditEvent",
+  "id" : "ExampleAuditEventLasning",
+  "meta" : {
+    "profile" : ["https://fhir.inera.se/ig/inera-pdl-svod/StructureDefinition/inera-pdl-auditevent"]
+  },
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Genererad berättande text: AuditEvent ExampleAuditEventLasning</b></p><a name=\"ExampleAuditEventLasning\"> </a><a name=\"hcExampleAuditEventLasning\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profil: <a href=\"StructureDefinition-inera-pdl-auditevent.html\">Inera PDL AuditEvent</a></p></div><p><b>category</b>: <span title=\"Koder:{http://terminology.hl7.org/CodeSystem/audit-event-type rest}\">Restful Operation</span></p><p><b>code</b>: <span title=\"Koder:{http://hl7.org/fhir/restful-interaction search-type}\">search-type</span></p><p><b>action</b>: Read</p><p><b>recorded</b>: 2026-03-02 09:15:00+0100</p><p><b>authorization</b>: <span title=\"Koder:{http://terminology.hl7.org/CodeSystem/v3-ActReason TREAT}\">treatment</span></p><p><b>patient</b>: <a href=\"file:///home/runner/work/inera-core/inera-core/output/Patient-ExamplePatient.html\">Anna Andersson  Female, Födelsedatum: 1978-05-23 ( http://electronichealth.se/identifier/personnummer#197805232382)</a></p><h3>Agents</h3><table class=\"grid\"><tr><td style=\"display: none\">-</td><td><b>Who</b></td><td><b>Requestor</b></td></tr><tr><td style=\"display: none\">*</td><td><a href=\"file:///home/runner/work/inera-core/inera-core/output/PractitionerRole-ExamplePractitionerRole.html\">Eva Svensson (urn:oid:1.2.752.29.4.19#SE2321000016-ABC123): Sjuksköterska at Vårdcentralen Solrosen (urn:oid:1.2.752.29.4.19#SE2321000016-VC123)</a></td><td>true</td></tr></table><h3>Sources</h3><table class=\"grid\"><tr><td style=\"display: none\">-</td><td><b>Observer</b></td></tr><tr><td style=\"display: none\">*</td><td><a href=\"file:///home/runner/work/inera-core/inera-core/output/Organization-ExampleOrganization.html\">Vårdcentralen Solrosen (urn:oid:1.2.752.29.4.19#SE2321000016-VC123)</a></td></tr></table><h3>Entities</h3><table class=\"grid\"><tr><td style=\"display: none\">-</td><td><b>What</b></td></tr><tr><td style=\"display: none\">*</td><td><a href=\"CareTeam/ExampleCareManager\">CareTeam/ExampleCareManager</a></td></tr></table></div>"
+  },
+  "category" : [{
+    "coding" : [{
+      "system" : "http://terminology.hl7.org/CodeSystem/audit-event-type",
+      "code" : "rest",
+      "display" : "Restful Operation"
+    }]
+  }],
+  "code" : {
+    "coding" : [{
+      "system" : "http://hl7.org/fhir/restful-interaction",
+      "code" : "search-type",
+      "display" : "search-type"
+    }]
+  },
+  "action" : "R",
+  "recorded" : "2026-03-02T09:15:00+01:00",
+  "authorization" : [{
+    "coding" : [{
+      "system" : "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+      "code" : "TREAT",
+      "display" : "treatment"
+    }]
+  }],
+  "patient" : {
+    "reference" : "Patient/ExamplePatient"
+  },
+  "agent" : [{
+    "who" : {
+      "reference" : "PractitionerRole/ExamplePractitionerRole"
+    },
+    "requestor" : true
+  }],
+  "source" : {
+    "observer" : {
+      "reference" : "Organization/ExampleOrganization"
+    }
+  },
+  "entity" : [{
+    "what" : {
+      "reference" : "CareTeam/ExampleCareManager"
+    }
+  }]
+}
