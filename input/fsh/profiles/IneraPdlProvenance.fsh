@@ -2,16 +2,16 @@ Profile: IneraPdlProvenance
 Parent: Provenance
 Id: inera-pdl-provenance
 Title: "Inera PDL Provenance"
-Description: "Ägarskap för en uppgift enligt PDL och SVOD: personuppgiftsansvarig vård- eller omsorgsgivare, ansvarig enhet och dokumentationstidpunkt. Underlag för spärrkontroll och åtkomst inom sammanhållen vård- och omsorgsdokumentation."
+Description: "Följesedel för en uppgift enligt PDL och SVOD: informationsägare (vårdenhet och vårdgivare) och dokumentationstidpunkt. Ersätter accessControlHeader i RIV-TA och är underlag för spärrkontroll och åtkomst."
 * ^status = #draft
 * ^publisher = "Inera AB"
 
 * target 1..* MS
-* target ^short = "Uppgifter som ägarskapet gäller"
+* target ^short = "Uppgiften som följesedeln gäller, till exempel en CareTeam"
 
 * recorded 1..1 MS
 * recorded ^short = "Dokumentationstidpunkt"
-* recorded ^definition = "Tidpunkt då uppgiften dokumenterades. Används vid spärrkontroll för att avgöra om en spärr gäller uppgiften."
+* recorded ^definition = "Tidpunkt då uppgiften dokumenterades. Används vid spärrkontroll för att avgöra om en spärr gäller uppgiften. Motsvarar blockComparisonTime i RIV-TA."
 
 * agent MS
 * agent ^slicing.discriminator.type = #value
@@ -19,18 +19,20 @@ Description: "Ägarskap för en uppgift enligt PDL och SVOD: personuppgiftsansva
 * agent ^slicing.rules = #open
 * agent ^slicing.description = "Aktörer enligt PDL och SVOD"
 * agent contains
-    personuppgiftsansvarig 1..1 MS and
-    ansvarigEnhet 1..1 MS and
+    informationsagare 1..1 MS and
     dokumenterande 0..1 MS
 
-* agent[personuppgiftsansvarig].type = PdlAktorstypCS#personuppgiftsansvarig
-* agent[personuppgiftsansvarig].who only Reference(IneraCoreOrganization)
-* agent[personuppgiftsansvarig] ^short = "Personuppgiftsansvarig vård- eller omsorgsgivare"
+* agent[informationsagare].type = $provenance-participant-type#custodian
+* agent[informationsagare] ^short = "Informationsägare"
+* agent[informationsagare] ^definition = "Den vårdenhet där uppgiften dokumenterats, för den vårdgivare som äger uppgiften."
+* agent[informationsagare].who only Reference(IneraCoreOrganization)
+* agent[informationsagare].who ^short = "Vårdenhet där uppgiften dokumenterats (HSA-id)"
+* agent[informationsagare].who ^definition = "Motsvarar accountableCareUnitId i RIV-TA."
+* agent[informationsagare].onBehalfOf 1..1 MS
+* agent[informationsagare].onBehalfOf only Reference(IneraCoreOrganization)
+* agent[informationsagare].onBehalfOf ^short = "Uppgiftsägande vårdgivare (HSA-id)"
+* agent[informationsagare].onBehalfOf ^definition = "Motsvarar accountableHealthcareProviderId i RIV-TA."
 
-* agent[ansvarigEnhet].type = PdlAktorstypCS#ansvarig-enhet
-* agent[ansvarigEnhet].who only Reference(IneraCoreOrganization)
-* agent[ansvarigEnhet] ^short = "Ansvarig vård- eller omsorgsenhet"
-
-* agent[dokumenterande].type = PdlAktorstypCS#dokumenterande
-* agent[dokumenterande].who only Reference(IneraCorePractitionerRole)
+* agent[dokumenterande].type = $provenance-participant-type#author
 * agent[dokumenterande] ^short = "Dokumenterande personal"
+* agent[dokumenterande].who only Reference(IneraCorePractitionerRole)

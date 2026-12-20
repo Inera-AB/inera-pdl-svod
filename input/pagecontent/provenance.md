@@ -1,21 +1,22 @@
-Ägarskapet för en uppgift uttrycks med en [Inera PDL Provenance](StructureDefinition-inera-pdl-provenance.html) som pekar på uppgiften i `target`.
+I RIV-TA ligger ägaruppgifterna i `accessControlHeader`, som alltid följer med svaret. I FHIR ligger samma uppgifter i en följesedel, en [Inera PDL Provenance](StructureDefinition-inera-pdl-provenance.html), som pekar på uppgiften i `target`.
 
-### Aktörer
+### Följesedeln
 
-| Aktör | Element | Krav |
-|---|---|---|
-| Personuppgiftsansvarig vård- eller omsorgsgivare | `agent[personuppgiftsansvarig].who` → Inera Core Organization | SKA |
-| Ansvarig vård- eller omsorgsenhet | `agent[ansvarigEnhet].who` → Inera Core Organization | SKA |
-| Dokumenterande personal | `agent[dokumenterande].who` → Inera Core PractitionerRole | KAN |
+| Element | Innehåll | RIV-TA | Krav |
+|---|---|---|---|
+| `target` | Uppgiften, till exempel en CareTeam | – | SKA |
+| `agent[informationsagare].type` | `custodian` (informationsägare) | – | SKA |
+| `agent[informationsagare].who` | Vårdenhet där uppgiften dokumenterats, med HSA-id | `accountableCareUnitId` | SKA |
+| `agent[informationsagare].onBehalfOf` | Uppgiftsägande vårdgivare, med HSA-id | `accountableHealthcareProviderId` | SKA |
+| `recorded` | Dokumentationstidpunkt | `blockComparisonTime` | SKA |
+| `agent[dokumenterande].who` | Dokumenterande personal (`type` = `author`) | – | KAN |
 
-Aktörerna skiljs åt med `agent.type` från kodsystemet [Aktörstyp enligt PDL och SVOD](CodeSystem-pdl-aktorstyp.html).
+Agenternas typ kommer från HL7:s kodsystem [provenance-participant-type](http://terminology.hl7.org/CodeSystem/provenance-participant-type).
 
-### Dokumentationstidpunkt
+### Hur följesedeln förmedlas
 
-`recorded` SKA anges med tidpunkten då uppgiften dokumenterades. Den används vid spärrkontroll för att avgöra om en spärr gäller uppgiften.
+En producent SKA kunna returnera följesedeln tillsammans med uppgifterna, till exempel med `_revinclude=Provenance:target` vid sökning. Tjänste-IG:n anger hur.
 
-### Hur Provenance förmedlas
+> EHDS-bryggan mappar i dag agenterna på ett annat sätt. Mappningen här är den gemensamma som tjänste-IG:erna ska följa.
 
-En producent SKA kunna returnera Provenance för de uppgifter tjänsten kräver, till exempel med `_revinclude=Provenance:target` vid sökning. Tjänste-IG:n anger hur.
-
-Se exemplet [Ägarskap för en fast kontakt](Provenance-ExampleProvenanceFastKontakt.html).
+Se exemplet [Följesedel för en fast kontakt](Provenance-ExampleProvenanceFastKontakt.html).

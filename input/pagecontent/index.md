@@ -4,7 +4,7 @@ Inera PDL och SVOD är det gemensamma regelverksskiktet för Ineras FHIR-tjänst
 
 | Del | Uttrycks med | Används till |
 |---|---|---|
-| [Ägarskap](provenance.html) | [Inera PDL Provenance](StructureDefinition-inera-pdl-provenance.html) | Personuppgiftsansvarig, ansvarig enhet och dokumentationstidpunkt, som underlag för spärrkontroll och åtkomst |
+| [Ägarskap](provenance.html) | [Inera PDL Provenance](StructureDefinition-inera-pdl-provenance.html) | Följesedel med informationsägare (vårdenhet och vårdgivare) och dokumentationstidpunkt, som underlag för spärrkontroll och åtkomst |
 | [Visning för invånaren](meta.html) | `meta.security` med [Visning för invånaren](ValueSet-invanarvisning-vs.html) | Om en uppgift får visas för invånaren |
 | [Logg](logg.html) | [Inera PDL AuditEvent](StructureDefinition-inera-pdl-auditevent.html) | Loggning av åtkomst, och invånarens insyn i loggen |
 

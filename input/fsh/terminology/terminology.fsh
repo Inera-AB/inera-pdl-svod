@@ -1,27 +1,3 @@
-CodeSystem: PdlAktorstypCS
-Id: pdl-aktorstyp
-Title: "Aktörstyp enligt PDL och SVOD"
-Description: "Typ av aktör i ägarskapet för en uppgift: den personuppgiftsansvariga vård- eller omsorgsgivaren, den ansvariga enheten och den personal som dokumenterade."
-* ^status = #draft
-* ^experimental = true
-* ^publisher = "Inera AB"
-* ^caseSensitive = true
-* #personuppgiftsansvarig "Personuppgiftsansvarig vård- eller omsorgsgivare"
-  "Den vård- eller omsorgsgivare som är personuppgiftsansvarig för uppgiften."
-* #ansvarig-enhet "Ansvarig vård- eller omsorgsenhet"
-  "Den vård- eller omsorgsenhet där uppgiften dokumenterades. Används vid spärrkontroll."
-* #dokumenterande "Dokumenterande personal"
-  "Den personal som dokumenterade uppgiften."
-
-ValueSet: PdlAktorstypVS
-Id: pdl-aktorstyp-vs
-Title: "Aktörstyp enligt PDL och SVOD"
-Description: "Tillåtna typer av aktörer i Inera PDL Provenance."
-* ^status = #draft
-* ^experimental = true
-* ^publisher = "Inera AB"
-* include codes from system PdlAktorstypCS
-
 CodeSystem: InvanarvisningCS
 Id: invanarvisning
 Title: "Visning för invånaren"

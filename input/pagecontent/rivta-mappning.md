@@ -2,8 +2,8 @@ Tjänstekontrakt enligt RIV-TA förmedlar PDL-information i en `accessControlHea
 
 | RIV-TA | FHIR | Kommentar |
 |---|---|---|
-| `accessControlHeader.accountableHealthcareProviderId` | `Provenance.agent[personuppgiftsansvarig].who` | |
-| `accessControlHeader.accountableCareUnitId` | `Provenance.agent[ansvarigEnhet].who` | |
+| `accessControlHeader.accountableHealthcareProviderId` | `Provenance.agent[informationsagare].onBehalfOf` | Uppgiftsägande vårdgivare |
+| `accessControlHeader.accountableCareUnitId` | `Provenance.agent[informationsagare].who` | Vårdenhet där uppgiften dokumenterats |
 | `accessControlHeader.blockComparisonTime` | `Provenance.recorded` | |
 | `accessControlHeader.patientId` | `Provenance.target` → resursens patient | Behöver inte förmedlas separat |
 | `accessControlHeader.approvedForPatient` | `meta.security` = `ej-for-invanare` när värdet är false | |

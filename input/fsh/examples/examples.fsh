@@ -1,12 +1,15 @@
 Instance: ExampleProvenanceFastKontakt
 InstanceOf: IneraPdlProvenance
-Title: "Ägarskap för en fast kontakt"
+Title: "Följesedel för en fast kontakt"
 Description: "Ägarskap för exemplet på en fast kontakt i JoL-on-FHIR."
 Usage: #example
 * target[0] = Reference(CareTeam/ExampleCareManager)
 * recorded = "2026-01-15T10:00:00+01:00"
-* agent[personuppgiftsansvarig].who = Reference(Organization/ExampleOrganization)
-* agent[ansvarigEnhet].who = Reference(Organization/ExampleOrganization)
+* agent[informationsagare].who = Reference(Organization/ExampleOrganization)
+* agent[informationsagare].who.display = "Vårdcentralen Solrosen"
+* agent[informationsagare].onBehalfOf.identifier.system = "urn:oid:1.2.752.29.4.19"
+* agent[informationsagare].onBehalfOf.identifier.value = "SE2321000016-0001"
+* agent[informationsagare].onBehalfOf.display = "Region Exempel"
 * agent[dokumenterande].who = Reference(PractitionerRole/ExamplePractitionerRole)
 
 Instance: ExampleAuditEventLasning
